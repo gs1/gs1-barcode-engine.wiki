@@ -185,6 +185,13 @@ The acceptable barcode contents varies between symbologies, as follows:
     * Unbracketed AI element string (*deprecated*)
     * Digital Link URI
 
+Plain data inputs to EAN/UPC and GS1 DataBar should normally include the check
+digit character. In case the check digit character is unknown it can be omitted
+and the "Calculate check digit" option selected, in which case it will be
+calculated and included automatically. This option should not be used when the
+check digit is known by the user since doing so will defeat its entire purpose:
+To guard against manual data input errors.
+
 When entering AI element string data it is simpler and less error prone to
 specify the input in human-friendly, bracketed format so that the encoding of
 data, including placing the required FNC1 separator characters in the correct

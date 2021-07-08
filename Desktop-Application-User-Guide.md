@@ -52,39 +52,6 @@ If the content field is well-formed then the generated barcode symbol will be
 displayed. Otherwise a descriptive error message will be shown. Correct the
 barcode contents and click the "Generate Barcode" button to try again.
 
-Depending upon the symbology, input may be accepted in one or more different
-formats:
-
-  * Plain data, for example `2112345678900` for EAN-13.
-  * Bracketed AI element string: `(01)02112345678900(98)TEST(99)ABC123`
-  * Unbracketed AI element string (where `#` denotes FNC1): `#010211234567890098TEST#99ABC123`
-  * Digital Link URI: `https://id.gs1.org/01/2112345678900?98=TEST&99=ABC123`
-
-Whenever AI element string data is being entered, it is recommended to provide
-the input in bracketed format. This way this program will take care of encoding
-the data, including placing the required FNC1 separator characters in the
-correct locations.
-
-As a form of visual validation, the user input will be echod back in an
-alternative format allowing the user to cross-check their intention.
-
-If the user enters a bracketed AI element string then the unbracketed message
-data will be shown:
-
-![Bracketed AI to unbracketed AI](images/gui_bracketed_ai_to_raw.png)
-
-If the user enters an unbracketed AI element string then this will be decoded
-into bracketed format and displayed:
-
-![Unbracketed AI to bracketed AI](images/gui_raw_ai_to_bracketed.png)
-
-If the user provides a Digital Link URI then the equivalent bracketed AI string will be displayed:
-
-![Digital Link URI to bracketed AI](images/gui_dl_to_ai.png)
-
-The user should carefully examine the alternative representation that is being
-shown to ensure that it reflects their intention.
-
 If the resulting barcode image is too large or too small to be rendered in the
 display window then it can be zoomed in or out using the screen zoom control at
 the bottom right. This affects the scale of the image as presented on screen
@@ -148,6 +115,14 @@ for your application.
 Accepted contents for each symbology
 ------------------------------------
 
+Depending upon the symbology, input may be provided in one or more different
+formats:
+
+  * Plain data, for example `2112345678900` for EAN-13.
+  * Bracketed AI element string: `(01)02112345678900(98)TEST(99)ABC123`
+  * Unbracketed AI element string (where `#` denotes FNC1): `#010211234567890098TEST#99ABC123`
+  * Digital Link URI: `https://id.gs1.org/01/2112345678900?98=TEST&99=ABC123`
+
 The acceptable barcode contents varies between symbologies, as follows:
 
   * EAN-13:
@@ -210,17 +185,37 @@ The acceptable barcode contents varies between symbologies, as follows:
     * Unbracketed AI element string (*deprecated*)
     * Digital Link URI
 
+When entering AI element string data it is simpler and less error prone to
+specify the input in human-friendly, bracketed format so that the encoding of
+data, including placing the required FNC1 separator characters in the correct
+locations, is taken care of automatically.
+
+Within bracketed AI element strings, a literal "(" character in an AI's data
+value must be escaped with a backslash character as `\(`.
+
 EAN/UPC, GS1 DataBar and GS1-128 symbols support using a Composite Component.
 The 2D component must be specified in the same syntax as the linear component,
 either as a bracketed or unbracketed AI element string.
 
-As stated elsewhere, for entering AI element string data it is simpler and less
-error prone to specify the input in human-friendly, bracketed format so that
-the encoding is taken care of automatically.
+As a form of visual validation, the user input will be echoed back in an
+alternative format allowing the user to cross-check their intention.
 
-In bracketed AI element strings, a literal "(" character in an AI's data value
-must be escaped with a backslash character as `\(`.
+If the user enters a bracketed AI element string then the unbracketed message
+data will be shown:
 
+![Bracketed AI to unbracketed AI](images/gui_bracketed_ai_to_raw.png)
+
+If the user enters an unbracketed AI element string then this will be decoded
+into bracketed format and displayed:
+
+![Unbracketed AI to bracketed AI](images/gui_raw_ai_to_bracketed.png)
+
+If the user provides a Digital Link URI then the equivalent bracketed AI string will be displayed:
+
+![Digital Link URI to bracketed AI](images/gui_dl_to_ai.png)
+
+The user should carefully examine the alternative representation that is being
+shown to ensure that it reflects their intention.
 
 ### Application Identifier validation
 

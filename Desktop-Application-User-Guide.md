@@ -119,9 +119,9 @@ Depending upon the symbology, input may be provided in one or more different
 formats:
 
   * Plain data, for example `2112345678900` for EAN-13.
-  * Bracketed AI element string: `(01)02112345678900(98)TEST(99)ABC123`
-  * Unbracketed AI element string (where `#` denotes FNC1): `#010211234567890098TEST#99ABC123`
-  * Digital Link URI: `https://id.gs1.org/01/2112345678900?98=TEST&99=ABC123`
+  * Bracketed AI element string, for example `(01)02112345678900(98)TEST(99)ABC123`
+  * Unbracketed AI element string (where `#` denotes FNC1), for example `#010211234567890098TEST#99ABC123`
+  * Digital Link URI, for example `https://id.gs1.org/01/2112345678900?98=TEST&99=ABC123`
 
 The acceptable barcode contents varies between symbologies, as follows:
 

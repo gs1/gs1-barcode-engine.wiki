@@ -307,7 +307,7 @@ for printing at specific real world dimensions.
 The options are as follows:
 
   * "Device resolution": The real world resolution of the output device in
-    units of either DPI or d/pmm.
+    units of either DPI or d/mm.
   * "Target X-dimension": The ideal X-dimension width in units corresponding to
     the device resolution.
   * "Min X-dimension": The minimum permissible X-dimension width in units
@@ -336,7 +336,7 @@ in the GS1 General Specifications.
 ![Application dropdown](images/gui_applications.png)
 
 Selecting an application will populate the target, minimum and maximum
-X-dimension using values for the current unit system (DPI or dp/mm). It will
+X-dimension using values for the current unit system (DPI or d/mm). It will
 also restrict the range of available symbologies to those applicable to the
 application.
 

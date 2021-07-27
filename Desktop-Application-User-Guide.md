@@ -2,14 +2,14 @@ This guide provides basic instructions for getting started with the
 demonstration desktop application that comes with the **GS1 Barcode Engine**.
 
 A description of the GS1 Barcode Engine is provided on the
-[project homepage](https://github.com/gs1/gs1-encoders/#readme).
+[project homepage](https://github.com/gs1/gs1-barcode-engine/#readme).
 
 Launching the application
 -------------------------
 
 Once the application has been downloaded to a location of your choice (or built
 from source) as described on the
-[project homepage](https://github.com/gs1/gs1-encoders/#readme), you can launch
+[project homepage](https://github.com/gs1/gs1-barcode-engine/#readme), you can launch
 it by double-clicking on the program icon.
 
 Note: The first time that you attempt to run the application your antivirus

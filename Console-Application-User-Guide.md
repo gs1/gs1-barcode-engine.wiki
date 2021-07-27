@@ -1,11 +1,11 @@
 This guide provides basic instructions for getting started with the demonstration console application that comes with the **GS1 Barcode Engine**.
 
-An overview of the features of the application is provided on the [project homepage](https://github.com/gs1/gs1-encoders/#readme).
+An overview of the features of the application is provided on the [project homepage](https://github.com/gs1/gs1-barcode-engine/#readme).
 
 Launching the application
 -------------------------
 
-Once the application has been downloaded to a location of your choice (or built from source) as described on the [project homepage](https://github.com/gs1/gs1-encoders/#readme), you can launch it by either double-clicking on the program icon (typical for Windows) or by entering the following at the command prompt (typical for Linux):
+Once the application has been downloaded to a location of your choice (or built from source) as described on the [project homepage](https://github.com/gs1/gs1-barcode-engine/#readme), you can launch it by either double-clicking on the program icon (typical for Windows) or by entering the following at the command prompt (typical for Linux):
 
 ```
 cd [location that you placed the binary]

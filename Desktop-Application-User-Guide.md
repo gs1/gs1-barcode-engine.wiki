@@ -187,9 +187,15 @@ The acceptable barcode contents varies between symbologies, as follows:
 
 Any "(" characters in AI element values must be escaped as "\(" to avoid conflating them with the start of the next AI.
 
-For symbologies that support a composite component (EAN/UPC, GS1 DataBar family as GS1-128), the data for the linear and 2D components must be provided as bracketed AI element strings separated by a "|" character, for example:
-
-(01)12345678901231|(10)ABC123(11)210630
+  * Composite Components (valid for EAN/UPC, GS1 DataBar family and GS1-128)
+    * Linear component:
+      * Bracketed AI element string
+      * Unbracketed AI element string (*deprecated*)
+    * 2D component:
+      * Must be same format as format as linear component
+    * Both components separated by a "|" character, for example:
+      * (01)12345678901231|(10)ABC123(11)210630
+      * ^0112345678901231|10ABC123^11210630
 
 ### Avoiding data input errors
 

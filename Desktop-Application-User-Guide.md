@@ -185,6 +185,12 @@ The acceptable barcode contents varies between symbologies, as follows:
     * Unbracketed AI element string (*deprecated*)
     * Digital Link URI
 
+Any "(" characters in AI element values must be escaped as "\(" to avoid conflating them with the start of the next AI.
+
+For symbologies that support a composite component (EAN/UPC, GS1 DataBar family as GS1-128), the data for the linear and 2D components must be provided as bracketed AI element strings separated by a "|" character, for example:
+
+(01)12345678901231|(10)ABC123(11)210630
+
 ### Avoiding data input errors
 
 Plain data inputs to EAN/UPC and GS1 DataBar should normally include the check
